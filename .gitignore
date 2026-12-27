@@ -1,0 +1,9 @@
+# Third-party reference images: this repository is public. Remove these two
+# lines only when the repository is private and the owner has agreed.
+workspace/references/**/*.jpg
+workspace/references/**/*.png
+
+# Heavy media: keep masters in cloud storage, not git
+workspace/projects/**/*.mp4
+workspace/projects/**/*.mov
+workspace/projects/**/*.wav

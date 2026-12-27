@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "ask": [
+      "Edit(/workspace/references/master/**)",
+      "Edit(/workspace/style-bible/**)",
+      "Edit(/workspace/voice/DERJA_PROFILE.md)",
+      "Edit(/workspace/APPROVALS.md)"
+    ]
+  }
+}
