@@ -23,6 +23,13 @@ The website files at the root (`index.html`, `styles.css`, `images/`, `README.md
 
 ## Permanent rules
 
+**Cost: free tools only**
+- Owner's instruction (2026-12-27): "St3ml free tool dima" (always use free tools).
+- Plan every step on a free tool or free tier. Do not use vidIQ paid generation or any paid service
+  or trial that bills afterwards, unless the owner asks for that specific use.
+- Free tiers have limits that change. Check them before relying on one, and say when a step has no free route.
+- See the free route in `workspace/production/TOOLS.md`.
+
 **Approval**
 - Generate no image, video, voice or music until the owner approves the production direction,
   recorded in `workspace/APPROVALS.md`. Then validate each gate in WORKFLOW.md before the next stage.

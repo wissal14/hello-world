@@ -3,6 +3,25 @@
 Re-check before relying on a row. Prices are vidIQ credits and change:
 use `vidiq_generation_models_list`, `vidiq_balance` and each tool's `quoteOnly`.
 
+## Free route (default, owner's instruction)
+
+Limits seen in web searches on 2026-12-27, many from secondary sites. Confirm in the tool itself.
+
+| Step | Free tool | Limit or catch |
+|---|---|---|
+| Script, shot list, prompts | Claude, this workspace | |
+| Stills | Google Flow or Gemini app | Daily limits |
+| Clips | Google Flow, Veo 3.1 Lite | About 50 credits a day, 10 per 4-8 s clip, no rollover, 18+ |
+| Clips, alternative | Wan 2.2 on a free hosted demo or notebook | Queues and short GPU time; not tested |
+| Voice, best accent | Owner's own recording | |
+| Voice, synthetic | Azure ar-TN Hedi or Reem, F0 tier | About 0.5M characters a month; sign-up may ask for a bank card; confirm these voices are included |
+| Lip-sync | No free route verified | Prefer shots that need none; test before promising |
+| Edit, captions | CapCut free | Some effects are Pro only |
+| Music and effects | CapCut's library | Check the licence for commercial use |
+| Joining, loudness, export | ffmpeg in Claude's container | |
+
+vidIQ generation below costs credits: not used unless the owner asks.
+
 ## Usable directly by Claude
 
 | Tool | Used for | Limits |
