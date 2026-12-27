@@ -20,6 +20,16 @@ Limits seen in web searches on 2026-12-27, many from secondary sites. Confirm in
 | Music and effects | CapCut's library | Check the licence for commercial use |
 | Joining, loudness, export | ffmpeg in Claude's container | |
 
+### Checked from Claude's container on 2026-12-27 (network hosts were added that day)
+
+| Tool | Result |
+|---|---|
+| `edge-tts` (pip) | Lists `ar-TN-HediNeural` (male) and `ar-TN-ReemNeural` (female). No key. Unofficial use of Microsoft Edge's read-aloud service: may stop working, commercial terms unclear. No speech generated yet |
+| image.pollinations.ai | Reachable, no key, lists only the `sana` model. Quality and character consistency untested; no reference-image support confirmed |
+| huggingface.co | Reachable. Video Spaces run on `<owner>-<space>.hf.space`; each needs its host allowed. `wan-ai-wan-2-2-5b.hf.space` returned 404. Candidate: `zerogpu-aoti/wan2-2-fp8da-aoti-faster`. A free account token gives about 5 GPU minutes a day |
+| labs.google (Flow) | Host allowed, but Flow needs the owner's Google sign-in: Claude cannot operate it |
+| Lip-sync | No free route verified |
+
 vidIQ generation below costs credits: not used unless the owner asks.
 
 ## Usable directly by Claude
