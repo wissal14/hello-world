@@ -19,7 +19,8 @@ Read `CLAUDE.md`, `workspace/APPROVALS.md`, `workspace/production/WORKFLOW.md` a
 
 - Say which stage and gate this is, the tool, why, the input, the output and what it feeds.
 - Save prompts, seeds, model names and job ids beside the output so a shot can be repeated.
-- Stop at the gate and show the result. Continue only on the owner's yes.
+- Only the script gate waits for the owner (see CLAUDE.md). Pass later gates on your own checks
+  and report what you could not check. Publishing and spending always wait for a yes.
 - Hosted tool links can expire: tell the owner to download anything worth keeping. This container is
   temporary and video files are not committed.
 

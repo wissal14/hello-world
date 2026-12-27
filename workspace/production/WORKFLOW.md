@@ -1,5 +1,9 @@
 # Production workflow, v1 (DRAFT until approved)
 
+**Approval gates (owner, 2026-12-27):** only GATE A, the script, waits for the owner. Gates B to F
+are now self-checks: apply the bible's style score and the checklist below, fix problems, continue.
+Publishing and spending always need the owner's explicit yes.
+
 **Voice before video.** The approved voice sets each shot's length and the lip movements. Animating
 first means paying for clips twice.
 
@@ -26,7 +30,7 @@ first means paying for clips twice.
 | 13 | Export | ffmpeg or CapCut | Master | Platform files |
 | 14 | Publish | Metricool or vidIQ | Files, captions | Draft first; publish only on the owner's yes |
 
-Test one shot from stage 7 to 9 before producing the rest.
+Test one shot from stage 7 to 9 before producing the rest (a self-check, no approval wait).
 
 ## Voice routes, best Tunisian accent first
 

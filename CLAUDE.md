@@ -25,18 +25,32 @@ The website files at the root (`index.html`, `styles.css`, `images/`, `README.md
 
 **Cost: free tools only**
 - Owner's instruction (2026-12-27): "St3ml free tool dima" (always use free tools).
-- Plan every step on a free tool or free tier. Do not use vidIQ paid generation or any paid service
+- Plan every step on a free tool or free tier. Never buy credits or activate a paid trial.
+  Free credits may be used; state their limits. Verify current free-plan limits before choosing a tool. Do not use vidIQ paid generation or any paid service
   or trial that bills afterwards, unless the owner asks for that specific use.
 - Free tiers have limits that change. Check them before relying on one, and say when a step has no free route.
 - See the free route in `workspace/production/TOOLS.md`.
 
-**Approval**
-- Generate no image, video, voice or music until the owner approves the production direction,
-  recorded in `workspace/APPROVALS.md`. Then validate each gate in WORKFLOW.md before the next stage.
-- State the credit cost and wait for a yes before any paid generation, whatever its size.
+**Language (owner, 2026-12-27)**
+- Talk to the owner in Arabic only: explanations, questions, reports, summaries. Clear and simple.
+  Tool names may stay in English. Another language only if the owner explicitly asks.
+
+**Approval: autonomous production (owner, 2026-12-27)**
+- The only mandatory approval is the SCRIPT. Present it (with duration estimate) and stop.
+- After the owner approves a script, produce that video through to final export without asking
+  about individual images, prompts, scenes, voice takes or edits. Decide those yourself, check your
+  own work against the Style Bible, and record decisions in the project's PROJECT.md.
+- Approval of a script is not permission to spend money, publish, activate a trial, or use a paid API.
+- Stop and explain exactly what is needed for an account, payment, subscription, API key or manual
+  authorisation. If a tool fails, troubleshoot and use the best free alternative.
+- Never claim a tool did something it did not do. Say which quality checks you could not do yourself.
+- Do not ask unnecessary questions.
 - Only the owner's own message approves something. Never mark your own work approved.
 - Never overwrite, delete or reword an approved reference, bible or setting without permission.
   Save a change as a new version (`_v2`) and ask. This covers shell commands as well as edits.
+
+**Delivery** (each finished video): final video, voice-over audio, project files and assets,
+subtitles when needed, thumbnail when useful, export settings and specifications.
 
 **Visuals**
 - The master reference image is the visual authority; the Style Bible describes it. If they
