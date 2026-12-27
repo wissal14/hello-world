@@ -24,8 +24,8 @@ Limits seen in web searches on 2026-12-27, many from secondary sites. Confirm in
 
 | Tool | Result |
 |---|---|
-| `edge-tts` (pip) | Lists `ar-TN-HediNeural` (male) and `ar-TN-ReemNeural` (female). No key. Unofficial use of Microsoft Edge's read-aloud service: may stop working, commercial terms unclear. No speech generated yet |
-| image.pollinations.ai | Reachable, no key, lists only the `sana` model. Quality and character consistency untested; no reference-image support confirmed |
+| `edge-tts` (pip) | Lists `ar-TN-HediNeural` (male) and `ar-TN-ReemNeural` (female). No key. Unofficial use of Microsoft Edge's read-aloud service: may stop working, commercial terms unclear. Speech test worked 2026-12-27 with `--proxy "$HTTPS_PROXY"`; accent not yet judged by the owner |
+| image.pollinations.ai | Reachable, no key, lists only the `sana` model. Tested 2026-12-27: poor match to the master style (near-photo or flat 3D, cold background), 576x1024, watermark, 1 image per 45 s. Not good enough for production |
 | huggingface.co | Reachable. Video Spaces run on `<owner>-<space>.hf.space`; each needs its host allowed. `wan-ai-wan-2-2-5b.hf.space` returned 404. Candidate: `zerogpu-aoti/wan2-2-fp8da-aoti-faster`. A free account token gives about 5 GPU minutes a day |
 | labs.google (Flow) | Host allowed, but Flow needs the owner's Google sign-in: Claude cannot operate it |
 | Lip-sync | No free route verified |
