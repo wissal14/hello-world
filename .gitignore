@@ -7,3 +7,5 @@ workspace/references/**/*.png
 workspace/projects/**/*.mp4
 workspace/projects/**/*.mov
 workspace/projects/**/*.wav
+
+workspace/references/**/*.mp4
