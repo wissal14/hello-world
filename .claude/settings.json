@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "ask": [
+      "mcp__vidIQ__vidiq_social_post_publish",
+      "mcp__vidIQ__vidiq_update_video",
+      "mcp__vidIQ__vidiq_update_video_thumbnail",
+      "mcp__vidIQ__vidiq_reply_to_comment",
+      "mcp__vidIQ__vidiq_youtube_comment_remove",
+      "mcp__vidIQ__vidiq_social_account_remove",
+      "mcp__vidIQ__vidiq_link_publish",
+      "mcp__vidIQ__vidiq_generate_video",
+      "mcp__vidIQ__vidiq_voiceover_generate",
+      "mcp__vidIQ__vidiq_audio_generate",
+      "mcp__vidIQ__vidiq_generate_music",
+      "mcp__vidIQ__vidiq_sound_effect_generate",
+      "mcp__vidIQ__vidiq_image_generate",
+      "mcp__vidIQ__vidiq_generate_thumbnail",
+      "mcp__vidIQ__vidiq_refine_thumbnail",
+      "mcp__vidIQ__vidiq_generate_clips",
+      "mcp__vidIQ__vidiq_motion_graphics",
+      "mcp__vidIQ__vidiq_compose",
+      "mcp__vidIQ__vidiq_edit_media",
+      "mcp__vidIQ__vidiq_media_upscale",
+      "mcp__vidIQ__vidiq_video_lip_sync",
+      "mcp__vidIQ__vidiq_video_motion_control",
+      "mcp__vidIQ__vidiq_script_film_start",
+      "mcp__vidIQ__vidiq_video_watch",
+      "mcp__Metricool_Social_Media_Management__createScheduledPost",
+      "mcp__Metricool_Social_Media_Management__createScheduledPostForReview",
+      "mcp__Metricool_Social_Media_Management__sendScheduledPostForReview",
+      "mcp__Metricool_Social_Media_Management__updateScheduledPost"
+    ]
+  }
+}
